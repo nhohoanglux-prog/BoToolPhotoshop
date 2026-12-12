@@ -3,7 +3,7 @@
     'use strict';
 
     // ===== Phiên bản panel – tăng số này mỗi lần sửa panel =====
-    var PANEL_VERSION = '1.7.0';
+    var PANEL_VERSION = '1.8.0';
     var PANEL_DATE = '2026-12-13';
     // Nơi lấy bản mới (kho GitHub công khai, cùng cấu trúc với file zip)
     var REPO = 'nhohoanglux-prog/BoToolPhotoshop';
@@ -63,8 +63,9 @@
     }
 
     // ---- Giao diện theo chủ đề (người dùng tự chọn) ----
-    var KEY_THEME = 'tl.theme';
-    var THEMES = [['ps', 'Theo Photoshop', 'linear-gradient(135deg,#323232 50%,#2d8ceb 50%)'],
+    var KEY_THEME = 'tl.theme2';
+    var THEMES = [['apple', 'Trắng tinh tế', 'linear-gradient(135deg,#fff 50%,#1d1d1f 50%)'],
+        ['ps', 'Theo Photoshop', 'linear-gradient(135deg,#323232 50%,#2d8ceb 50%)'],
         ['giay', 'Giấy ấm', 'linear-gradient(135deg,#f5f0e8 50%,#a9583e 50%)'],
         ['dem', 'Đêm tím', 'linear-gradient(135deg,#0f1011 50%,#8b93f8 50%)'],
         ['muc', 'Trắng đen', 'linear-gradient(135deg,#fff 50%,#111 50%)'],
@@ -72,7 +73,7 @@
     function setTheme(id) {
         var box = $('themes'), name = '';
         box.innerHTML = '';
-        if (!THEMES.some(function (t) { return t[0] === id; })) id = 'ps';
+        if (!THEMES.some(function (t) { return t[0] === id; })) id = 'apple';
         THEMES.forEach(function (t) {
             var b = document.createElement('button');
             b.className = 'sw' + (t[0] === id ? ' on' : '');
@@ -511,7 +512,7 @@
     function markUpdate(on, n) {
         var b = $('btnUpdate');
         b.classList.toggle('has-update', !!on);
-        b.textContent = on ? '⬇ ' + n + ' bản mới' : '⬇ Cập nhật';
+        b.textContent = on ? n + ' bản mới' : 'Cập nhật';
         b.title = on ? 'Có ' + n + ' bản mới. Bấm để cập nhật ngay.' : 'Tải bản mới của panel và các tool';
     }
 
@@ -532,7 +533,7 @@
     $('ver').innerHTML = 'Tool Launcher v' + PANEL_VERSION + ' · ' + fmtDate(PANEL_DATE) + ' · <a id="lnkIntro">Giới thiệu</a> · <a id="lnkNews">Có gì mới ›</a>';
     $('lnkNews').onclick = showChangelog;
     $('lnkIntro').onclick = showIntro;
-    setTheme(store(KEY_THEME) || 'ps');
+    setTheme(store(KEY_THEME) || 'apple');
     var chk = $('chkHide');
     chk.checked = autoHideOn();
     chk.onchange = function () { store(KEY_AUTOHIDE, chk.checked ? '1' : '0'); setStatus(chk.checked ? 'Bấm tool thì bảng tự ẩn, chạy xong tự hiện lại.' : 'Bảng sẽ không tự ẩn khi chạy tool.'); };

@@ -1,6 +1,7 @@
 # Nhật ký cập nhật
 
 ## 2026-12-13
+- Panel Tool Launcher v1.8.0: giao diện mặc định mới "Trắng tinh tế" (kiểu Apple): nền trắng, nét mảnh, bớt chữ thừa.
 - Panel Tool Launcher v1.7.0: giao diện mới dạng thẻ, chọn được 5 chủ đề (Theo Photoshop, Giấy ấm, Đêm tím, Trắng đen, Bản vẽ xanh) bằng chấm màu cuối bảng; thêm mục "Giới thiệu".
 
 ## 2026-12-12
