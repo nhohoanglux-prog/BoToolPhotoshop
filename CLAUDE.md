@@ -31,7 +31,7 @@ HuongDan.txt                      hướng dẫn cài 5 bước (UTF-8 có BOM, 
   Thanh Tool = extension `com.phuc.toollauncher.bar` (bar.html/js/bar.js/css/bar.css, Panel, Menu "Thanh Tool", dùng chung host.jsx): chỉ hiện tool đã ghim, chỉ icon, tooltip = title, rộng > cao thì xếp ngang. Ghim: chuột phải tool trong Tool Launcher → menu Ghim/Bỏ ghim/Mở Thanh Tool/Chạy tool. Danh sách ghim + thư mục lưu ở `Folder.userData/BoToolPhotoshop/ThanhTool.json` ({folder, pins:[tên file viết thường]}), đổi xong bắn sự kiện CSXS `com.phuc.toollauncher.pins` để Thanh Tool tải lại. Thanh Tool chạy tool ngay trong engine của nó (không tự ẩn). CHƯA kiểm chứng trên Photoshop thật.
 - Người dùng đã chạy panel trên Photoshop thật (v1.2.0 hoạt động).
 
-- Chủ đề giao diện (v1.7.0, 2026-12-13, Phúc chê panel xấu, muốn chọn theo chủ đề): css/themes.css + setTheme() trong main.js, localStorage tl.theme. Không dùng flex gap (Chromium cũ). Thiết kế mới đọc KienThucKienTruc He-thong/skills/thiet-ke-giao-dien. CHƯA chạy trên Photoshop thật.
+- Chủ đề giao diện (v1.7.0, 2026-12-13, Phúc chê panel xấu, muốn chọn theo chủ đề): css/themes.css + setTheme() trong main.js, localStorage tl.theme2, mặc định "apple" (trắng tinh tế kiểu Apple, Phúc yêu cầu 2026-12-13: đẹp, sạch, trắng, tinh tế). Không dùng flex gap (Chromium cũ). Thiết kế mới đọc KienThucKienTruc He-thong/skills/thiet-ke-giao-dien. CHƯA chạy trên Photoshop thật.
 
 ## Quy ước đầu file mỗi tool (bắt buộc, lưu UTF-8 có BOM)
 ```

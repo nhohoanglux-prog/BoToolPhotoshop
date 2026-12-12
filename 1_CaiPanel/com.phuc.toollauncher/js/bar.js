@@ -24,7 +24,7 @@
         } catch (e) {}
     }
     // Dùng chung chủ đề đã chọn ở bảng Tool Launcher
-    function theme() { try { document.body.setAttribute('data-theme', localStorage.getItem('tl.theme') || 'ps'); } catch (e) {} }
+    function theme() { try { document.body.setAttribute('data-theme', localStorage.getItem('tl.theme2') || 'apple'); } catch (e) {} }
     window.addEventListener('storage', theme);
     theme();
     function layout() { document.body.classList.toggle('h', window.innerWidth > window.innerHeight); }

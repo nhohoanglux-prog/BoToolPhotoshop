@@ -1,8 +1,8 @@
 {
   "panel": {
-    "version": "1.7.0",
+    "version": "1.8.0",
     "date": "2026-12-13",
-    "notes": "Giao diện mới dạng thẻ, chọn được 5 chủ đề (Theo Photoshop, Giấy ấm, Đêm tím, Trắng đen, Bản vẽ xanh) bằng chấm màu cuối bảng; thêm mục \"Giới thiệu\".",
+    "notes": "Giao diện mặc định mới \"Trắng tinh tế\" (kiểu Apple): nền trắng, nét mảnh, bớt chữ thừa.",
     "files": [
       "CSXS/manifest.xml",
       "bar.html",
@@ -80,6 +80,10 @@
   "news": [
     {
       "date": "2026-12-13",
+      "text": "Panel Tool Launcher v1.8.0: giao diện mặc định mới \"Trắng tinh tế\" (kiểu Apple): nền trắng, nét mảnh, bớt chữ thừa."
+    },
+    {
+      "date": "2026-12-13",
       "text": "Panel Tool Launcher v1.7.0: giao diện mới dạng thẻ, chọn được 5 chủ đề (Theo Photoshop, Giấy ấm, Đêm tím, Trắng đen, Bản vẽ xanh) bằng chấm màu cuối bảng; thêm mục \"Giới thiệu\"."
     },
     {
@@ -113,10 +117,6 @@
     {
       "date": "2026-11-26",
       "text": "KeDuongGiong.jsx v1.0.0: tool mới \"Đường gióng artboard\": bấm biểu tượng là kẻ đường gióng để canh bố cục: đường giữa (chia đôi), chia 3 ngang, chia 3 dọc, lưới 3x3 hoặc tất cả; rê chuột vào biểu tượng mới hiện tên; áp cho artboard đang chọn hoặc tất cả artboard; Hủy là trả như cũ."
-    },
-    {
-      "date": "2026-11-26",
-      "text": "Panel Tool Launcher v1.6.0: mỗi tool có icon riêng. Thêm bảng \"Thanh Tool\" chỉ có icon của các tool bạn ghim (chuột phải vào tool trong Tool Launcher → Ghim lên Thanh Tool); kéo dính vào cạnh nào cũng được, tự xếp ngang hoặc dọc, rê chuột hiện tên. Cần tắt và mở lại Photoshop một lần sau khi cập nhật."
     }
   ]
 }
