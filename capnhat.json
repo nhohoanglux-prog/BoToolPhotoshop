@@ -48,6 +48,13 @@
       "notes": "Thêm nút \"Xoá hết đường gióng\" (xoá mọi đường gióng của artboard đang chọn hoặc tất cả, kể cả đường bạn tự kéo tay, khỏi kéo từng cái ra ngoài); xoá nhanh không mở hộp thoại: giữ phím Shift rồi bấm tool là xoá sạch đường gióng cả file (Ctrl+Z để lấy lại)."
     },
     {
+      "path": "RaiCay.jsx",
+      "name": "Rải cây mặt bằng",
+      "version": "1.0.0",
+      "date": "2026-12-12",
+      "notes": "Tool mới \"Rải cây mặt bằng\": khoanh mảng xanh rồi bấm, rải tán cây tròn, cụm lá mờ và nền cỏ chấm caro; chỉnh cỡ tán, mật độ, đổi cách rải."
+    },
+    {
       "path": "SoTrangTuDong.jsx",
       "name": "Số trang tự động",
       "version": "1.7.0",
@@ -70,6 +77,10 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-12",
+      "text": "RaiCay.jsx v1.0.0: tool mới \"Rải cây mặt bằng\": khoanh mảng xanh rồi bấm, rải tán cây tròn, cụm lá mờ và nền cỏ chấm caro; chỉnh cỡ tán, mật độ, đổi cách rải."
+    },
     {
       "date": "2026-11-26",
       "text": "XuatArtboardNen.jsx v1.7.0: xuất xong tự mở File Explorer và bôi chọn đúng file vừa xuất (sửa lỗi chỉ mở thư mục mà không chọn file); tên file tự gắn ngày giờ (ví dụ \"Port_2026-11-26_10h43.pdf\", JPG/PNG thì vào thư mục riêng cùng tên) để không trùng, dễ tìm; bảng kết quả ghi rõ tên và đường dẫn đầy đủ, có nút \"Chép đường dẫn\". Tắt được 2 việc này bằng ô trong phần \"Lưu vào\"."
@@ -105,10 +116,6 @@
     {
       "date": "2026-11-25",
       "text": "SoTrangTuDong.jsx v1.7.0: màu số \"Tự động\" (bật sẵn): đo nền ngay chỗ đặt số trên từng trang, nền sáng thì số đen, nền tối thì số trắng; tắt ô \"Tự động\" để dùng 1 màu cố định như cũ."
-    },
-    {
-      "date": "2026-11-25",
-      "text": "SoTrangTuDong.jsx v1.6.0: ĐÃ TÌM RA lỗi số trang trái nằm giữa: Photoshop hiểu sai một kiểu câu lệnh chọn trái/giữa/phải nên \"trái\" bị đọc thành \"giữa\". Đã sửa, số trang chẵn giờ nằm đúng góc trái; bỏ bảng thông tin kiểm tra."
     }
   ]
 }

@@ -1,5 +1,8 @@
 # Nhật ký cập nhật
 
+## 2026-12-12
+- RaiCay.jsx v1.0.0: tool mới "Rải cây mặt bằng": khoanh mảng xanh rồi bấm, rải tán cây tròn, cụm lá mờ và nền cỏ chấm caro; chỉnh cỡ tán, mật độ, đổi cách rải.
+
 ## 2026-11-26
 - XuatArtboardNen.jsx v1.7.0: xuất xong tự mở File Explorer và bôi chọn đúng file vừa xuất (sửa lỗi chỉ mở thư mục mà không chọn file); tên file tự gắn ngày giờ (ví dụ "Port_2026-11-26_10h43.pdf", JPG/PNG thì vào thư mục riêng cùng tên) để không trùng, dễ tìm; bảng kết quả ghi rõ tên và đường dẫn đầy đủ, có nút "Chép đường dẫn". Tắt được 2 việc này bằng ô trong phần "Lưu vào".
 - Bộ tool Photoshop giờ chỉ chứa tool Photoshop: plugin SketchUp "Mặt bằng xiên" đã chuyển sang kho riêng BoToolSketchUp (chia sẻ cho ai thì người đó chỉ nhận đúng bộ của phần mềm đó).
