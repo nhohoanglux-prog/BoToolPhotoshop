@@ -1,0 +1,33 @@
+/* Giao diện theo chủ đề (v1.7.0). Màu tham khảo các DESIGN.md: Claude, Linear, Vercel.
+   Không dùng flex "gap": Chromium cũ của Photoshop 2021 bỏ qua, nên dùng margin. */
+body { --card:rgba(255,255,255,.05); --tile:rgba(255,255,255,.08); --on:#fff; --r:8px; --head:"Segoe UI Semibold","Segoe UI",sans-serif; }
+body.light { --card:#fff; --tile:#e9e9ee; }
+body[data-theme="giay"] { --bg:#f5f0e8; --fg:#141413; --muted:#6c6a64; --line:#e3dbd0; --hover:#ebe4d8; --accent:#a9583e; --input:#fffdf8; --card:#fffdf8; --tile:#f0e2d8; --r:10px; --head:Cambria,"Times New Roman",serif; }
+body[data-theme="dem"] { --bg:#0f1011; --fg:#f7f8f8; --muted:#9095a0; --line:#26282e; --hover:#1f2126; --accent:#8b93f8; --input:#17181b; --card:#17181b; --tile:#23253a; --on:#0f1011; }
+body[data-theme="muc"] { --bg:#fff; --fg:#111; --muted:#5c5c5c; --line:#dcdcdc; --hover:#f2f2f2; --accent:#111; --input:#fff; --card:#fff; --tile:#f2f2f2; --r:3px; }
+body[data-theme="xanh"] { --bg:#0e2a47; --fg:#eaf4ff; --muted:#9dbbd8; --line:#2c5075; --hover:#1a426a; --accent:#7fd4ff; --input:#0b2139; --card:#123355; --tile:#1b4570; --on:#0b2139; --r:2px; }
+body[data-theme="xanh"] #list { background-image:linear-gradient(rgba(127,212,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(127,212,255,.07) 1px,transparent 1px); background-size:16px 16px; }
+
+#top { padding:10px 10px 8px; }
+#search { padding:8px 10px; border-radius:var(--r); }
+#bar { gap:0; margin-top:8px; }
+#bar button { border-radius:var(--r); padding:5px 4px; margin-left:4px; background:var(--card); font-family:inherit; }
+#bar button:first-child { margin-left:0; }
+#list { padding:2px 8px 10px; }
+.group { margin-top:8px; }
+.ghead { padding:4px 2px 6px; font-family:var(--head); font-size:11.5px; }
+.tool { gap:0; align-items:center; padding:8px; margin-bottom:5px; background:var(--card); border:1px solid var(--line); border-radius:var(--r); }
+.tool:hover, .tool.sel { background:var(--hover); border-color:var(--accent); }
+.tool .ico { flex:0 0 32px; width:32px; height:32px; margin:0 10px 0 0; border-radius:var(--r); background:var(--tile); color:var(--accent); opacity:1; display:flex; align-items:center; justify-content:center; }
+.tool .name { font-family:var(--head); font-size:12.5px; }
+.tool .desc { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.badge { background:var(--accent); color:var(--on); }
+#news { border-radius:var(--r); background:var(--card); border-left-color:var(--accent); }
+#news .nb button { border-radius:var(--r); }
+#news .nb button.primary, #bar button.has-update { border-color:var(--accent); color:var(--accent); }
+#opts { padding:5px 10px 2px; }
+#themes { display:flex; align-items:center; margin-top:5px; }
+#themes .sw { width:16px; height:16px; margin-left:6px; padding:0; border-radius:50%; border:1px solid var(--muted); cursor:pointer; }
+#themes .sw.on { box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent); }
+#themes .tn { margin-left:10px; color:var(--fg); }
+#ver { padding-top:3px; }

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ExtensionManifest Version="7.0" ExtensionBundleId="com.phuc.toollauncher" ExtensionBundleVersion="1.6.0" ExtensionBundleName="Tool Launcher">
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.phuc.toollauncher" ExtensionBundleVersion="1.7.0" ExtensionBundleName="Tool Launcher">
   <ExtensionList>
-    <Extension Id="com.phuc.toollauncher.panel" Version="1.6.0" />
-    <Extension Id="com.phuc.toollauncher.bg" Version="1.6.0" />
-    <Extension Id="com.phuc.toollauncher.bar" Version="1.6.0" />
+    <Extension Id="com.phuc.toollauncher.panel" Version="1.7.0" />
+    <Extension Id="com.phuc.toollauncher.bg" Version="1.7.0" />
+    <Extension Id="com.phuc.toollauncher.bar" Version="1.7.0" />
   </ExtensionList>
   <ExecutionEnvironment>
     <HostList>

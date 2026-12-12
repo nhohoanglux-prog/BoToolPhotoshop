@@ -1,5 +1,8 @@
 # Nhật ký cập nhật
 
+## 2026-12-13
+- Panel Tool Launcher v1.7.0: giao diện mới dạng thẻ, chọn được 5 chủ đề (Theo Photoshop, Giấy ấm, Đêm tím, Trắng đen, Bản vẽ xanh) bằng chấm màu cuối bảng; thêm mục "Giới thiệu".
+
 ## 2026-12-12
 - RaiCay.jsx v1.0.0: tool mới "Rải cây mặt bằng": khoanh mảng xanh rồi bấm, rải tán cây tròn, cụm lá mờ và nền cỏ chấm caro; chỉnh cỡ tán, mật độ, đổi cách rải.
 

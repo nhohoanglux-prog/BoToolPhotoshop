@@ -3,8 +3,8 @@
     'use strict';
 
     // ===== Phiên bản panel – tăng số này mỗi lần sửa panel =====
-    var PANEL_VERSION = '1.6.0';
-    var PANEL_DATE = '2026-11-25';
+    var PANEL_VERSION = '1.7.0';
+    var PANEL_DATE = '2026-12-13';
     // Nơi lấy bản mới (kho GitHub công khai, cùng cấu trúc với file zip)
     var REPO = 'nhohoanglux-prog/BoToolPhotoshop';
     var UPDATE_BASE = 'https://raw.githubusercontent.com/' + REPO + '/main/';
@@ -60,6 +60,44 @@
             document.documentElement.style.setProperty('--bg', 'rgb(' + r + ',' + g + ',' + b + ')');
             document.body.classList.toggle('light', (r + g + b) / 3 > 128);
         } catch (e) { /* giữ màu tối mặc định */ }
+    }
+
+    // ---- Giao diện theo chủ đề (người dùng tự chọn) ----
+    var KEY_THEME = 'tl.theme';
+    var THEMES = [['ps', 'Theo Photoshop', 'linear-gradient(135deg,#323232 50%,#2d8ceb 50%)'],
+        ['giay', 'Giấy ấm', 'linear-gradient(135deg,#f5f0e8 50%,#a9583e 50%)'],
+        ['dem', 'Đêm tím', 'linear-gradient(135deg,#0f1011 50%,#8b93f8 50%)'],
+        ['muc', 'Trắng đen', 'linear-gradient(135deg,#fff 50%,#111 50%)'],
+        ['xanh', 'Bản vẽ xanh', 'linear-gradient(135deg,#0e2a47 50%,#7fd4ff 50%)']];
+    function setTheme(id) {
+        var box = $('themes'), name = '';
+        box.innerHTML = '';
+        if (!THEMES.some(function (t) { return t[0] === id; })) id = 'ps';
+        THEMES.forEach(function (t) {
+            var b = document.createElement('button');
+            b.className = 'sw' + (t[0] === id ? ' on' : '');
+            b.title = t[1];
+            b.setAttribute('aria-label', 'Giao diện ' + t[1]);
+            b.style.background = t[2];
+            b.onclick = function () { setTheme(t[0]); };
+            box.appendChild(b);
+            if (t[0] === id) name = t[1];
+        });
+        var tn = document.createElement('span');
+        tn.className = 'tn';
+        tn.textContent = name;
+        box.appendChild(tn);
+        document.body.setAttribute('data-theme', id);
+        store(KEY_THEME, id);
+    }
+
+    function showIntro() {
+        showNews('Bộ Tool Photoshop của Nho', [
+            { label: 'Những việc lặp lại khi dàn trang, diễn họa mặt bằng và xuất hồ sơ kiến trúc: bấm một lần là xong.' },
+            { label: 'Tìm nhanh', notes: 'Gõ tên tool, không cần dấu, rồi nhấn Enter.' },
+            { label: 'Ghim tool hay dùng', notes: 'Chuột phải vào tool để đưa lên Thanh Tool.' },
+            { label: 'Luôn mới', notes: 'Bấm ⬇ Cập nhật, không phải cài lại.' }
+        ], [{ text: 'Đóng', onClick: hideNews }]);
     }
 
     // ---- Nạp danh sách tool ----
@@ -491,8 +529,10 @@
     $('btnOpen').onclick = function () { var f = store(KEY_FOLDER); if (f) call('TL_openFolder', f); else pickFolder(); };
 
     if (cep) applyTheme();
-    $('ver').innerHTML = 'Tool Launcher v' + PANEL_VERSION + ' · ' + fmtDate(PANEL_DATE) + ' · <a id="lnkNews">Có gì mới ›</a>';
+    $('ver').innerHTML = 'Tool Launcher v' + PANEL_VERSION + ' · ' + fmtDate(PANEL_DATE) + ' · <a id="lnkIntro">Giới thiệu</a> · <a id="lnkNews">Có gì mới ›</a>';
     $('lnkNews').onclick = showChangelog;
+    $('lnkIntro').onclick = showIntro;
+    setTheme(store(KEY_THEME) || 'ps');
     var chk = $('chkHide');
     chk.checked = autoHideOn();
     chk.onchange = function () { store(KEY_AUTOHIDE, chk.checked ? '1' : '0'); setStatus(chk.checked ? 'Bấm tool thì bảng tự ẩn, chạy xong tự hiện lại.' : 'Bảng sẽ không tự ẩn khi chạy tool.'); };
