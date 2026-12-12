@@ -23,6 +23,10 @@
             document.body.classList.toggle('light', (r + g + b) / 3 > 128);
         } catch (e) {}
     }
+    // Dùng chung chủ đề đã chọn ở bảng Tool Launcher
+    function theme() { try { document.body.setAttribute('data-theme', localStorage.getItem('tl.theme') || 'ps'); } catch (e) {} }
+    window.addEventListener('storage', theme);
+    theme();
     function layout() { document.body.classList.toggle('h', window.innerWidth > window.innerHeight); }
     window.addEventListener('resize', layout);
 
