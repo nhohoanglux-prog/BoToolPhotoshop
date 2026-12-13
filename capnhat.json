@@ -23,9 +23,9 @@
     {
       "path": "BrushMauNuoc.jsx",
       "name": "Brush màu nước & mây",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "date": "2026-12-14",
-      "notes": "Tool mới \"Brush màu nước & mây\": bấm vào hình là chọn ngay brush (20 màu nước, 16 mây). Cần giải nén thư mục _Brush (gửi riêng) vào thư mục tool."
+      "notes": "Brush được chép sẵn vào Documents\\Adobe\\BoToolBrush, không cần giải nén tay."
     },
     {
       "path": "CheDoNhe.jsx",
@@ -87,6 +87,10 @@
   "news": [
     {
       "date": "2026-12-14",
+      "text": "BrushMauNuoc.jsx v1.0.1: brush được chép sẵn vào Documents\\Adobe\\BoToolBrush, không cần giải nén tay."
+    },
+    {
+      "date": "2026-12-14",
       "text": "BrushMauNuoc.jsx v1.0.0: tool mới \"Brush màu nước & mây\": bấm vào hình là chọn ngay brush (20 màu nước, 16 mây). Cần giải nén thư mục _Brush (gửi riêng) vào thư mục tool."
     },
     {
@@ -120,10 +124,6 @@
     {
       "date": "2026-11-26",
       "text": "SketchUp Mặt bằng xiên v1.0.0: plugin SketchUp mới (cài bằng file MatBangXien.rbz): biến mô hình thành ảnh mặt bằng xiên kiểu axonometric: chọn cao độ cắt (gõ số, bấm vào mô hình, hoặc nhiều tầng), góc xiên 15–75° hay tự gõ, hướng đổ, xoay mặt bằng; 8 kiểu hiển thị (nền đen cắt trắng như ref, vẽ tay chì, bút bi xanh...), xuất PNG."
-    },
-    {
-      "date": "2026-11-26",
-      "text": "KeDuongGiong.jsx v1.1.0: thêm nút \"Xoá hết đường gióng\" (xoá mọi đường gióng của artboard đang chọn hoặc tất cả, kể cả đường bạn tự kéo tay, khỏi kéo từng cái ra ngoài); xoá nhanh không mở hộp thoại: giữ phím Shift rồi bấm tool là xoá sạch đường gióng cả file (Ctrl+Z để lấy lại)."
     }
   ]
 }

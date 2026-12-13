@@ -3,15 +3,16 @@
   @name: Brush màu nước & mây
   @group: Diễn họa
   @desc: Bấm vào hình là chọn ngay brush đó (20 màu nước, 16 mây).
-  @version: 1.0.0
+  @version: 1.0.1
   @date: 2026-12-14
   @icon: brush
 */
-// File .abr và ảnh xem trước nằm trong thư mục "_Brush" cạnh tool này.
+// File .abr và ảnh xem trước: thư mục "_Brush" cạnh tool, hoặc Documents\Adobe\BoToolBrush.
 
 (function () {
     var SETS = [{"file": "MauNuoc.abr", "pre": "mn", "title": "Màu nước", "names": ["Watercolor 1", "Watercolor  2", "Watercolor  3", "Watercolor  4", "Watercolor 5", "Watercolor 6", "Watercolor 7", "Watercolor 8", "Watercolor 9", "Watercolor 10", "Watercolor 11", "Watercolor 12", "Watercolor 13", "Watercolor 14", "Watercolor 15", "Watercolor 16", "Watercolor 17", "Watercolor 18", "Watercolor 19", "Watercolor 20"]}, {"file": "May.abr", "pre": "may", "title": "Mây", "names": ["Clouds 2", "Clouds 3", "Clouds 4", "Storm Clouds", "Clouds 1", "Clouds 2", "Clouds 3", "Clouds 4", "Clouds 5", "Clouds 6", "Clouds 8", "Clouds 7", "Clouds 9", "Clouds 10", "Clouds 11", "Clouds 12"]}];
     var dir = new Folder(new File($.fileName).parent.fsName + '/_Brush');
+    if (!dir.exists) dir = new Folder(Folder.myDocuments.fsName + '/Adobe/BoToolBrush');
 
     // Tên mọi brush đang có trong Photoshop, đúng thứ tự bảng Brushes.
     function loadedNames() {
@@ -53,7 +54,7 @@
     }
 
     if (!dir.exists) {
-        alert('Chưa có thư mục brush:\n' + dir.fsName + '\n\nGiải nén file BrushMauNuoc.zip vào thư mục tool rồi bấm lại.');
+        alert('Chưa có thư mục brush:\n' + dir.fsName + '\n\nNhờ Claude chép brush vào thư mục này rồi bấm lại.');
         return;
     }
 
