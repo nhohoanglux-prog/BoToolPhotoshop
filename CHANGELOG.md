@@ -1,5 +1,8 @@
 # Nhật ký cập nhật
 
+## 2026-12-14
+- BrushMauNuoc.jsx v1.0.0: tool mới "Brush màu nước & mây": bấm vào hình là chọn ngay brush (20 màu nước, 16 mây). Cần giải nén thư mục _Brush (gửi riêng) vào thư mục tool.
+
 ## 2026-12-13
 - Panel Tool Launcher v1.8.0: giao diện mặc định mới "Trắng tinh tế" (kiểu Apple): nền trắng, nét mảnh, bớt chữ thừa.
 - Panel Tool Launcher v1.7.0: giao diện mới dạng thẻ, chọn được 5 chủ đề (Theo Photoshop, Giấy ấm, Đêm tím, Trắng đen, Bản vẽ xanh) bằng chấm màu cuối bảng; thêm mục "Giới thiệu".

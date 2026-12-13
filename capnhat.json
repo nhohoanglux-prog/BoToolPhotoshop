@@ -21,6 +21,13 @@
   },
   "tools": [
     {
+      "path": "BrushMauNuoc.jsx",
+      "name": "Brush màu nước & mây",
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "notes": "Tool mới \"Brush màu nước & mây\": bấm vào hình là chọn ngay brush (20 màu nước, 16 mây). Cần giải nén thư mục _Brush (gửi riêng) vào thư mục tool."
+    },
+    {
       "path": "CheDoNhe.jsx",
       "name": "Chế độ nhẹ (bớt lag khi dàn trang)",
       "version": "1.1.0",
@@ -79,6 +86,10 @@
   ],
   "news": [
     {
+      "date": "2026-12-14",
+      "text": "BrushMauNuoc.jsx v1.0.0: tool mới \"Brush màu nước & mây\": bấm vào hình là chọn ngay brush (20 màu nước, 16 mây). Cần giải nén thư mục _Brush (gửi riêng) vào thư mục tool."
+    },
+    {
       "date": "2026-12-13",
       "text": "Panel Tool Launcher v1.8.0: giao diện mặc định mới \"Trắng tinh tế\" (kiểu Apple): nền trắng, nét mảnh, bớt chữ thừa."
     },
@@ -113,10 +124,6 @@
     {
       "date": "2026-11-26",
       "text": "KeDuongGiong.jsx v1.1.0: thêm nút \"Xoá hết đường gióng\" (xoá mọi đường gióng của artboard đang chọn hoặc tất cả, kể cả đường bạn tự kéo tay, khỏi kéo từng cái ra ngoài); xoá nhanh không mở hộp thoại: giữ phím Shift rồi bấm tool là xoá sạch đường gióng cả file (Ctrl+Z để lấy lại)."
-    },
-    {
-      "date": "2026-11-26",
-      "text": "KeDuongGiong.jsx v1.0.0: tool mới \"Đường gióng artboard\": bấm biểu tượng là kẻ đường gióng để canh bố cục: đường giữa (chia đôi), chia 3 ngang, chia 3 dọc, lưới 3x3 hoặc tất cả; rê chuột vào biểu tượng mới hiện tên; áp cho artboard đang chọn hoặc tất cả artboard; Hủy là trả như cũ."
     }
   ]
 }
