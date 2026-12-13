@@ -88,3 +88,8 @@ Người dùng hay chia sẻ bộ tool cho người khác, nên mỗi phần m�
   Sửa plugin SketchUp thì làm ở kho đó, đọc CLAUDE.md của kho đó.
 - Phần mềm mới (InDesign, AutoCAD…) thì tạo kho mới BoTool<TênPhầnMềm>.
 Không để code phần mềm khác vào kho này. Tool Photoshop HatAnh.jsx (hạt ảnh cho ảnh xuất từ SketchUp) vẫn ở đây vì nó là .jsx.
+
+## 🔴 CHỌN MODEL (Phúc, 14.12.2026)
+- Ưu tiên model nhẹ, ít token: việc không quá khó dùng **Haiku** (kể cả khi giao việc cho subagent); Haiku làm không được mới dùng **Sonnet**. Kết quả vẫn phải chính xác.
+- **Không dùng Opus** hoặc model nặng hơn, trừ khi Phúc cho phép.
+- AI không tự đổi được model của đoạn chat: chat đang ở model nặng thì nhắc Phúc 1 dòng để đổi.
