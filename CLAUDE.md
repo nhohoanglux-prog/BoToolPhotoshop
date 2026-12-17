@@ -97,3 +97,6 @@ Không để code phần mềm khác vào kho này. Tool Photoshop HatAnh.jsx (h
 - Ưu tiên model nhẹ, ít token: việc không quá khó dùng **Haiku** (kể cả khi giao việc cho subagent); Haiku làm không được mới dùng **Sonnet**. Kết quả vẫn phải chính xác.
 - **Không dùng Opus** hoặc model nặng hơn, trừ khi Phúc cho phép.
 - AI không tự đổi được model của đoạn chat: chat đang ở model nặng thì nhắc Phúc 1 dòng để đổi.
+
+## ⛔ Làm theo ảnh ref (Phúc, 17.12.2026, BẮT BUỘC)
+Trước khi làm theo ảnh ref: phóng to ảnh, lập bảng cho từng thành phần (số lượng, ngang/dọc, kích thước và tỷ lệ, cách mỗi mép, khoảng cách giữa các cái, lớp trong/ngoài, xử lý góc). Số ước từ ảnh ghi là SUY LUẬN; không rõ thì hỏi. Làm xong đối chiếu lại từng dòng với ref.
