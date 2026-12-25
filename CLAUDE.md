@@ -100,3 +100,6 @@ Không để code phần mềm khác vào kho này. Tool Photoshop HatAnh.jsx (h
 
 ## ⛔ Làm theo ảnh ref (Phúc, 17.12.2026, BẮT BUỘC)
 Trước khi làm theo ảnh ref: phóng to ảnh, lập bảng cho từng thành phần (số lượng, ngang/dọc, kích thước và tỷ lệ, cách mỗi mép, khoảng cách giữa các cái, lớp trong/ngoài, xử lý góc). Số ước từ ảnh ghi là SUY LUẬN; không rõ thì hỏi. Làm xong đối chiếu lại từng dòng với ref.
+
+## [Phúc 25.12.2026] Spec-kit
+Tool mới, tính năng nhiều bước, lỗi sửa mãi chưa xong: viết đặc tả trước theo kho KienThucKienTruc `He-thong/skills/spec-kit/SKILL.md`. Việc nhỏ thì không dùng. Kho này công khai: đặc tả không ghi thông tin riêng.

@@ -1,5 +1,8 @@
 # Nhật ký cập nhật
 
+## 2026-12-25
+- Quy trình: tool mới/tính năng lớn viết đặc tả trước (spec-kit bản gọn), xem CLAUDE.md.
+
 ## 2026-12-14
 - BrushMauNuoc.jsx v1.0.1: brush được chép sẵn vào Documents\Adobe\BoToolBrush, không cần giải nén tay.
 - BrushMauNuoc.jsx v1.0.0: tool mới "Brush màu nước & mây": bấm vào hình là chọn ngay brush (20 màu nước, 16 mây). Cần giải nén thư mục _Brush (gửi riêng) vào thư mục tool.
