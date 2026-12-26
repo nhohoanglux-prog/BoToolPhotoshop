@@ -70,6 +70,13 @@
       "notes": "Màu số \"Tự động\" (bật sẵn): đo nền ngay chỗ đặt số trên từng trang, nền sáng thì số đen, nền tối thì số trắng; tắt ô \"Tự động\" để dùng 1 màu cố định như cũ."
     },
     {
+      "path": "ThuocDo.jsx",
+      "name": "Thước đo",
+      "version": "1.0.0",
+      "date": "2026-12-26",
+      "notes": "Tool mới \"Thước đo\": kéo một đoạn bằng thước Ruler (hoặc chấm điểm bằng Pen) rồi bấm tool là số đo nằm ngay trên đoạn thẳng; 4 kiểu thể hiện (Chấm và nhãn, Nét kiến trúc, Mũi tên, Thước vạch); tỷ lệ 1/N, theo đoạn đã biết, cỡ giấy hoặc pixel; chấm nhiều điểm thì ra từng đoạn và tổng."
+    },
+    {
       "path": "XoayIsometric.jsx",
       "name": "Xoay ảnh Isometric",
       "version": "1.6.1",
@@ -85,6 +92,14 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-26",
+      "text": "ThuocDo.jsx v1.0.0: tool mới \"Thước đo\": kéo một đoạn bằng thước Ruler (hoặc chấm điểm bằng Pen) rồi bấm tool là số đo nằm ngay trên đoạn thẳng; 4 kiểu thể hiện (Chấm và nhãn, Nét kiến trúc, Mũi tên, Thước vạch); tỷ lệ 1/N, theo đoạn đã biết, cỡ giấy hoặc pixel; chấm nhiều điểm thì ra từng đoạn và tổng."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Quy trình: tool mới/tính năng lớn viết đặc tả trước (spec-kit bản gọn), xem CLAUDE.md."
+    },
     {
       "date": "2026-12-14",
       "text": "BrushMauNuoc.jsx v1.0.1: brush được chép sẵn vào Documents\\Adobe\\BoToolBrush, không cần giải nén tay."
@@ -116,14 +131,6 @@
     {
       "date": "2026-11-26",
       "text": "SketchUp Mặt bằng xiên v1.1.0: tự cập nhật như panel Photoshop: mở công cụ là tự kiểm tra, có bản mới thì hiện khung \"🔔 Có bản mới\", bấm \"⬇ Cập nhật ngay\" rồi tắt mở lại SketchUp; link \"Kiểm tra cập nhật\" để kiểm tra tay."
-    },
-    {
-      "date": "2026-11-26",
-      "text": "HatAnh.jsx v1.0.0: tool mới \"Hạt ảnh\": phủ 1 lớp hạt nhẹ như ảnh phim (hợp ảnh nền tối) hoặc vân giấy vẽ (hợp ảnh nền sáng), chỉnh lượng hạt, độ mềm, độ đậm; dùng cho ảnh mặt bằng xiên xuất từ SketchUp."
-    },
-    {
-      "date": "2026-11-26",
-      "text": "SketchUp Mặt bằng xiên v1.0.0: plugin SketchUp mới (cài bằng file MatBangXien.rbz): biến mô hình thành ảnh mặt bằng xiên kiểu axonometric: chọn cao độ cắt (gõ số, bấm vào mô hình, hoặc nhiều tầng), góc xiên 15–75° hay tự gõ, hướng đổ, xoay mặt bằng; 8 kiểu hiển thị (nền đen cắt trắng như ref, vẽ tay chì, bút bi xanh...), xuất PNG."
     }
   ]
 }
