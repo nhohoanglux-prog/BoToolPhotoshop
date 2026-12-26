@@ -1,5 +1,8 @@
 # Nhật ký cập nhật
 
+## 2026-12-26
+- ThuocDo.jsx v1.0.0: tool mới "Thước đo": kéo một đoạn bằng thước Ruler (hoặc chấm điểm bằng Pen) rồi bấm tool là số đo nằm ngay trên đoạn thẳng; 4 kiểu thể hiện (Chấm và nhãn, Nét kiến trúc, Mũi tên, Thước vạch); tỷ lệ 1/N, theo đoạn đã biết, cỡ giấy hoặc pixel; chấm nhiều điểm thì ra từng đoạn và tổng.
+
 ## 2026-12-25
 - Quy trình: tool mới/tính năng lớn viết đặc tả trước (spec-kit bản gọn), xem CLAUDE.md.
 
