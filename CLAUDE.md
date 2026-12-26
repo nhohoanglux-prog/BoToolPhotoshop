@@ -94,10 +94,10 @@ Người dùng hay chia sẻ bộ tool cho người khác, nên mỗi phần m�
 - Phần mềm mới (InDesign, AutoCAD…) thì tạo kho mới BoTool<TênPhầnMềm>.
 Không để code phần mềm khác vào kho này. Tool Photoshop HatAnh.jsx (hạt ảnh cho ảnh xuất từ SketchUp) vẫn ở đây vì nó là .jsx.
 
-## 🔴 CHỌN MODEL (Phúc, 14.12.2026)
-- Ưu tiên model nhẹ, ít token: việc không quá khó dùng **Haiku** (kể cả khi giao việc cho subagent); Haiku làm không được mới dùng **Sonnet**. Kết quả vẫn phải chính xác.
-- **Không dùng Opus** hoặc model nặng hơn, trừ khi Phúc cho phép.
-- AI không tự đổi được model của đoạn chat: chat đang ở model nặng thì nhắc Phúc 1 dòng để đổi.
+## 🔴 CHỌN MODEL (Phúc, 26.12.2026, thay bản 14.12)
+- **Chỉ dùng Sonnet** (kể cả khi mở luồng mới hay giao việc cho subagent). Không dùng Opus, Haiku hay model khác.
+- Ngoại lệ duy nhất: chính Phúc tự chọn hoặc yêu cầu model khác.
+- AI không tự đổi được model của đoạn chat: chat đang chạy model khác mà Phúc không chọn thì nhắc 1 dòng để đổi.
 
 ## ⛔ Làm theo ảnh ref (Phúc, 17.12.2026, BẮT BUỘC)
 Trước khi làm theo ảnh ref: phóng to ảnh, lập bảng cho từng thành phần (số lượng, ngang/dọc, kích thước và tỷ lệ, cách mỗi mép, khoảng cách giữa các cái, lớp trong/ngoài, xử lý góc). Số ước từ ảnh ghi là SUY LUẬN; không rõ thì hỏi. Làm xong đối chiếu lại từng dòng với ref.
