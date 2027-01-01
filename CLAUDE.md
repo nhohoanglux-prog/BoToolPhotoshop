@@ -104,3 +104,6 @@ Trước khi làm theo ảnh ref: phóng to ảnh, lập bảng cho từng thàn
 
 ## [Phúc 25.12.2026] Spec-kit
 Tool mới, tính năng nhiều bước, lỗi sửa mãi chưa xong: viết đặc tả trước theo kho KienThucKienTruc `He-thong/skills/spec-kit/SKILL.md`. Việc nhỏ thì không dùng. Kho này công khai: đặc tả không ghi thông tin riêng.
+
+## MCP (01.01.2027)
+`MCP/photoshop.jsx` = lệnh tắt cho cầu nối Claude (gói .mcpb đóng ở kho BoToolSketchUp: `MCP/dong_goi_mcp.sh`). Sửa file này thì đóng lại .mcpb. CHƯA chạy trên Photoshop thật.
