@@ -1,5 +1,8 @@
 # Nhật ký cập nhật
 
+## 2027-01-02
+- Panel Tool Launcher v1.9.0: giao diện mới "Chữ lớn" giống trang tải trên web: nền trắng, chữ Playfair, nhóm đánh số.
+
 ## 2027-01-01
 - MCP 3.0 cho Photoshop (MCP/photoshop.jsx): Claude Desktop sửa file đang mở bằng lệnh tắt; cầu nối ở kho BoToolSketchUp MCP/.
 

@@ -107,3 +107,5 @@ Tool mới, tính năng nhiều bước, lỗi sửa mãi chưa xong: viết đ�
 
 ## MCP (01.01.2027)
 `MCP/photoshop.jsx` = lệnh tắt cho cầu nối Claude (gói .mcpb đóng ở kho BoToolSketchUp: `MCP/dong_goi_mcp.sh`). Sửa file này thì đóng lại .mcpb. CHƯA chạy trên Photoshop thật.
+
+- Giao diện mặc định "tapchi" (v1.9.0, Phúc 02.01.2027): giống trang Tải bộ tool trên web (nền trắng, Playfair nhúng base64 trong themes.css, nhóm đánh số). CHƯA chạy trên Photoshop thật.
