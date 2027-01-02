@@ -1,0 +1,3 @@
+# BrushMauNuoc.jsx (Diễn họa) – ghi chú, lịch sử (tách từ CLAUDE.md)
+
+| BrushMauNuoc.jsx | Diễn họa | v1.0.1 (brush trên máy Phúc ở C:\Users\PC\Documents\Adobe\BoToolBrush, chép qua app; đường dẫn D:\@TỔNG TOOL CLAUDE không còn thấy trên ổ D ngày 14.12.2026). Bản đầu (2026-12-14), CHƯA chạy trên Photoshop thật. Lưới ảnh xem trước 2 thẻ (20 màu nước, 16 mây), bấm là chọn brush + Brush tool. File `_Brush/MauNuoc.abr`, `May.abr`, ảnh `mnNN.png`, `mayNN.png` cạnh tool: brush của bên thứ ba, KHÔNG đưa lên kho công khai này (giao riêng bằng BrushMauNuoc.zip). Chưa nạp thì app.load(abr); tìm cả bộ theo đúng thứ tự tên trong presetManager rồi chọn theo vị trí (bộ mây có tên trùng). |

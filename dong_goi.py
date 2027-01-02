@@ -16,7 +16,7 @@ def header(path):
 
 # Đọc CHANGELOG: [(ngày, dòng)]
 news, date = [], ''
-for line in open(os.path.join(ROOT, 'CHANGELOG.md'), encoding='utf-8'):
+for line in [l for f in ('CHANGELOG.md', os.path.join('lich-su', 'CHANGELOG-cu.md')) for l in open(os.path.join(ROOT, f), encoding='utf-8')]:
     m = re.match(r'##\s*(\d{4}-\d{2}-\d{2})', line)
     if m: date = m.group(1); continue
     if line.startswith('- ') and date: news.append((date, line[2:].strip()))
